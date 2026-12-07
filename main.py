@@ -1,3 +1,4 @@
+# Astral Age pilot entrypoint: copy the 8-still sheet to the output dir.
 import os
 import shutil
 
